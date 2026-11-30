@@ -80,7 +80,6 @@ main {
 
 .zoomable-img-container {
     position: relative;
-    display: inline-block;
 }
 
 .zoomable-img-container::after {
@@ -158,7 +157,7 @@ main {
 .image-column {
     display: flex;
     gap: 10px;
-    align-items: stretch;
+    align-items: flex-start;
     width: 100%;
     max-width: 1820px;
 }
@@ -168,7 +167,6 @@ main {
     gap: 10px;
     flex: 2 1 0;
     min-width: 0;
-    outline: 2px solid lime;
 }
 
 .image-large-group figure {
@@ -176,7 +174,6 @@ main {
     min-width: 0;
     max-width: 600px;
     margin: 0;
-    outline: 2px solid blue;
 }
 
 .image-large-group img {
@@ -196,20 +193,22 @@ main {
 
 
 .image-2column-2row {
-    /*height: calc(600px * 1040 / 1343);*/
-    height: calc(100% - 50px);
     display: grid;
     grid-template-columns: repeat(2, minmax(0, 1fr));
     grid-template-rows: repeat(2, minmax(0, 1fr));
     column-gap: 5px;
     row-gap: 5px;
-    flex: 1;
-    min-width: 0;
-    outline: 2px solid red;
+    flex: none;
+    width: calc(100% - 6px);
+    aspect-ratio: 1343 / 1040;
+    box-sizing: border-box;
 }
 
 /* Die vier direkten Grid-Elemente */
 .image-2column-2row > figure {
+    display: flex;
+    align-items: center;
+    justify-content: center;
     min-width: 0;
     min-height: 0;
     margin: 0;
@@ -217,7 +216,6 @@ main {
 
 /* Bildcontainer innerhalb der Grid-Elemente */
 .image-2column-2row .zoomable-img-container {
-    display: block;
     width: 100%;
 }
 
@@ -225,9 +223,8 @@ main {
 .image-2column-2row img {
     display: block;
     width: 100%;
-    max-width: none;
     height: auto;
-    object-fit: contain;
+    max-width: none;
 }
 
 
@@ -257,7 +254,6 @@ main {
     position: fixed;
     z-index: 10001;
     pointer-events: none;
-
     align-items: center;
     gap: 12px;
 
