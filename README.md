@@ -9,14 +9,14 @@
 <br>
 
 ## Die Website auf dem Mini-Server ist erreichbar unter:
-[www.syscrafting.de](https://www.syscrafting.de)
+**[www.syscrafting.de](https://www.syscrafting.de)**
 <br>
 <br>
 
 ## Meine Website als Langzeitprojekt
 
-Meine Website ist als Plattform für spannende Projekte gedacht, die mich faszinieren und die ich mit anderen Interessierten teilen möchte.
+Auf dieser Website teile ich spannende Projekte, die mich faszinieren, mit anderen Interessierten.
 
 Das erste Projekt auf meiner Website ist die Anleitung für das [Ren'Py Image Positioning Tool](https://www.syscrafting.de/ipt.html).
 
-[GitHub-Repository des Ren'Py Image Positioning Tools](https://github.com/Daniel180183/RenPy-Image-Positioning-Tool).
+Ren'Py Image Positioning Tool: [GitHub-Repository](https://github.com/Daniel180183/RenPy-Image-Positioning-Tool).
