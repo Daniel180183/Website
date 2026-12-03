@@ -210,7 +210,7 @@
     <br>
     <h3 id="rotate_image">Bild drehen</h3>
 
-    <p>Rotate left und Rotate right drehen das Bild nach links oder rechts.</p>
+    <p>Rotate left und Rotate right dreht das Bild nach links oder rechts.</p>
 
     <div class="image-column">
 
@@ -260,7 +260,7 @@
                 <figure style="text-align: left; margin: 0;">
                     <div class="zoomable-img-container">
                         <img src="images/enter_rotate_range_btn.png"
-                            alt="Bild: Rotationsbereich erhöhen."
+                            alt="Bild: Eingabefeld Rotationsbereich öffnen."
                             class="zoomable-img"
                             onclick="openModal(this)">
                     </div>
@@ -269,21 +269,88 @@
                 <figure style="text-align: left; margin: 0;">
                     <div class="zoomable-img-container">
                         <img src="images/enter_rotate_range.png"
-                            alt="Bild: Rotationsbereich erhöhen."
+                            alt="Bild: Eingabefeld Rotationsbereich."
                             class="zoomable-img"
                             onclick="openModal(this)">
                     </div>
                 </figure>
             </div>
-            <figcaption>Drehbereich mit "+", "-" oder Eingabe mit "Rotate Range" festlegen.</figcaption>
+            <figcaption>Der Drehbereich kann mit "+", "-" oder durch Eingabe mit "Rotate Range" festgelegt werden.</figcaption>
         </figure>
 
     </div>
 
-    <br>
     <h3 id="zoom_image">Bild zoomen</h3>
 
-    <p>Zoom + und Zoom - zoom das Bild herein und hinaus.</p>
+    <p>Die Zoom + und Zoom - Funktionen erhöhen bzw. reduzieren den Zoomfaktor, was zu einer Vergrößerung bzw. Verkleinerung des Bildes führt.</p>
+
+    <div class="image-column">
+
+        <div class="image-large-group">
+            <figure>
+                <div class="zoomable-img-container">
+                    <img src="images/edit_image_zoom_plus.png"
+                        alt="Bild: Zoom +"
+                        class="zoomable-img"
+                        onclick="openModal(this)">
+                </div>
+                <figcaption>Bild vergrößern.</figcaption>
+            </figure>
+
+            <figure>
+                <div class="zoomable-img-container">
+                    <img src="images/edit_image_zoom_minus.png"
+                        alt="Bild: Zoom -"
+                        class="zoomable-img"
+                        onclick="openModal(this)">
+                </div>
+                <figcaption>Bild verkleinern.</figcaption>
+            </figure>
+        </div>
+
+        <figure class="image-grid-figure">
+            <div class="image-2column-2row">
+
+                <figure style="text-align: left; margin: 0;">
+                    <div class="zoomable-img-container">
+                        <img src="images/zoom_range_plus.png"
+                            alt="Bild: Zoomfaktor erhöhen."
+                            class="zoomable-img"
+                            onclick="openModal(this)">
+                    </div>
+                </figure>
+
+                <figure style="text-align: left; margin: 0;">
+                    <div class="zoomable-img-container">
+                        <img src="images/zoom_range_minus.png"
+                            alt="Bild: Zoomfaktor verringern."
+                            class="zoomable-img"
+                            onclick="openModal(this)">
+                    </div>
+                </figure>
+
+                <figure style="text-align: left; margin: 0;">
+                    <div class="zoomable-img-container">
+                        <img src="images/enter_zoom_range_btn.png"
+                            alt="Bild: Eingabefeld Zoomfaktor öffnen."
+                            class="zoomable-img"
+                            onclick="openModal(this)">
+                    </div>
+                </figure>
+
+                <figure style="text-align: left; margin: 0;">
+                    <div class="zoomable-img-container">
+                        <img src="images/enter_zoom_range.png"
+                            alt="Bild: Eingabefeld Zoomfaktor."
+                            class="zoomable-img"
+                            onclick="openModal(this)">
+                    </div>
+                </figure>
+            </div>
+            <figcaption>Der Zoomfaktor kann mit "+", "-" oder durch Eingabe "Zoom range" festgelegt werden.</figcaption>
+        </figure>
+
+    </div>
 
     <h3 id="function_table">Funktionsübersicht</h3>
     <table id="function_table_content">
