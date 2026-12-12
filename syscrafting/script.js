@@ -326,7 +326,7 @@ function fadeOutCallIpt() {
     element.classList.add("fade-out");
 
     setTimeout(() => {
-        window.location.href = "ipt.html";
+        window.location.href = "https://syscrafting.de/ipt.html";
     }, 500);
 }
 
@@ -337,7 +337,7 @@ function fadeOutCallIndex() {
     element.classList.add("fade-out");
 
     setTimeout(() => {
-        window.location.href = "index.html";
+        window.location.href = "https://syscrafting.de/index.html";
     }, 500);
 }
 
@@ -348,7 +348,7 @@ function fadeOutCallDownloads() {
     element.classList.add("fade-out");
 
     setTimeout(() => {
-        window.location.href = "downloads.html";
+        window.location.href = "https://syscrafting.de/downloads.html";
     }, 500);
 }
 
