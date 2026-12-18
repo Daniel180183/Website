@@ -1,0 +1,105 @@
+
+const OFFLINE_HTML = '<!DOCTYPE html>
+<html lang="de" class="website">
+
+<head>
+    <meta charset="UTF-8">
+
+    <title>Der Server ist offline.</title>
+
+    <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background-color: #f4f6f8;
+      color: #1f2937;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      padding: 20px;
+    }
+    .card {
+      background: #ffffff;
+      max-width: 480px;
+      width: 100%;
+      padding: 40px 32px;
+      border-radius: 12px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+      text-align: center;
+    }
+    .badge {
+      display: inline-block;
+      background: #fee2e2;
+      color: #b91c1c;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 16px;
+    }
+    h1 {
+      font-size: 24px;
+      margin-bottom: 12px;
+      color: #111827;
+    }
+    p {
+      font-size: 16px;
+      line-height: 1.5;
+      color: #4b5563;
+      margin-bottom: 24px;
+    }
+    button {
+      background-color: #2563eb;
+      color: #ffffff;
+      border: none;
+      padding: 12px 24px;
+      font-size: 15px;
+      font-weight: 500;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background-color 0.2s;
+    }
+    button:hover {
+      background-color: #1d4ed8;
+    }
+  </style>
+</head>'
+
+
+export default {
+  async fetch(request) {
+    try {
+      // Anfrage normal an deinen Ursprungsserver weiterleiten
+      const response = await fetch(request);
+
+      // Wenn der Server einen typischen Offline-/Gateway-Fehler meldet (502, 503, 504, 521-523)
+      if ([502, 503, 504, 521, 522, 523].includes(response.status)) {
+        return new Response(OFFLINE_HTML, {
+          status: 503,
+          headers: {
+            "Content-Type": "text/html; charset=utf-8",
+            "Cache-Control": "no-store"
+          }
+        });
+      }
+
+      // Ansonsten die normale Antwort deines Servers durchreichen
+      return response;
+
+    } catch (error) {
+      // Falls die Verbindung zum Server komplett fehlschlägt
+      return new Response(OFFLINE_HTML, {
+        status: 503,
+        headers: {
+          "Content-Type": "text/html; charset=utf-8",
+          "Cache-Control": "no-store"
+        }
+      });
+    }
+  }
+};

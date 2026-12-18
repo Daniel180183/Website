@@ -3,7 +3,7 @@
 <html lang="de" class="website">
 
 <head>
-    <base href="https://origin.syscrafting.de">
+    <base href="/">
 
     <link rel="icon" href="data:,">
 
@@ -22,7 +22,7 @@
 
 <body>
     <header class="logo-header">
-        <img src="https://origin.syscrafting.de/images/logo_website.webp"
+        <img src="/images/logo_website.webp"
             class="logo-website"
             alt="Logo Website"
         >
@@ -70,6 +70,7 @@
 
     <br>
     <br>
+    <p>Lokal auf dem Tower.</p>
     <h1>Ren'Py Image Positioning Tool</h1>
 
     <p>Bei der Erstellung von Ren'Py-Projekten störte mich immer wieder, dass ich beim Positionieren von Bildern die Koordinaten abschätzen und das Script zur Kontrolle ständig neu laden musste. Um diesen Ablauf komfortabler zu gestalten, habe ich das Ren’Py Image Positioning Tool entwickelt. Damit können während eines laufenden Projektes Bilder geladen sowie deren Größe, Winkel und Position präzise angepasst werden. Die exakten Koordinaten und Eigenschaften der Bilder werden anschließend geordnet in einer Datei gespeichert, so dass sie sich bequem in das Projekt-Skript übertragen lassen.</p>
@@ -142,10 +143,79 @@
         </li>
     </ul>
 
-
+    <br>
     <h3 id="installation">Installation</h3>
 
-    <p>In Entwicklung...</p>
+    <p>
+        Nach dem Download, Entpacken und Starten des Image Positioning Tools, erscheint der Startbildschirm.
+    </p>
+
+    <figure style="text-align: left; margin: 0;">
+        <img src="/images/start_screen.webp"
+            alt="Bild: Startbildschirm."
+            class="zoomable-img"
+            onclick="openModal(this)">
+        <figcaption>
+            Installation / Image Positioning Testmenü.
+        </figcaption>
+    </figure>
+
+    <br>
+    <p>
+        "Search for RenPy projects" durchsucht alle eingehängten Laufwerke nach Ren'Py-Projekten.
+        <br>Der Fortschritt der Suche und die Anzahl der gefundenen Projekte werden angezeigt.
+        <br>"Return" beendet die Installation und kehrt zum Hauptmenü zurück.
+    </p>
+
+    <div class="image-column">
+
+        <figure style="text-align: left; margin: 0;">
+            <img src="/images/installation_search_btn.webp"
+                alt="Bild: Projektsuche."
+                class="zoomable-img"
+                onclick="openModal(this)">
+            <figcaption>
+                Nach Projekten suchen.
+            </figcaption>
+        </figure>
+
+        <figure style="text-align: left; margin: 0;">
+            <img src="/images/installation_return.webp"
+                alt="Bild: Projektsuche."
+                class="zoomable-img"
+                onclick="openModal(this)">
+            <figcaption>
+                Zum Hauptmenü zurückkehren.
+            </figcaption>
+        </figure>
+
+        <figure style="text-align: left; margin: 0;">
+            <img src="/images/installation_search_and_cancel.webp"
+                alt="Bild: Projektsuche."
+                class="zoomable-img"
+                onclick="openModal(this)">
+            <figcaption>
+                Fortschritt Projektsuche / Suche abbrechen.
+            </figcaption>
+        </figure>
+
+    </div>
+
+    <br>
+
+    <p>Nach der Projektsuche können mit "Show Ren'Py projects" alle gefundenen Projekte angezeigt und ausgewählt werden.
+    <br>"Delete Ren'Py projects data" entfernt die gefundenen Projekte aus dem Suchspeicher.
+    </br>
+
+    <figure style="text-align: left; margin: 0;">
+        <img src="/images/installation_show_search_results_btn.webp"
+            alt="Bild: Ergebnisse der Projektsuche."
+            class="zoomable-img"
+            onclick="openModal(this)">
+        <figcaption>
+            Abgeschlossene Projektsuche.
+        </figcaption>
+    </figure>
 
     <br>
     <h3 id="start_image_move">Image Move Menu starten</h3>
@@ -158,22 +228,26 @@
 
         <figure style="text-align: left; margin: 0;">
             <div class="zoomable-img-container">
-                <img src="https://origin.syscrafting.de/images/overlay_buttons.webp"
+                <img src="/images/overlay_buttons.webp"
                     alt="Bild: Overlay Schaltflächen im laufenden Spiel."
                     class="zoomable-img"
                     onclick="openModal(this)">
             </div>
-            <figcaption>Overlay Schaltflächen im laufenden Spiel.</figcaption>
+            <figcaption>
+                Overlay Schaltflächen im laufenden Spiel.
+            </figcaption>
         </figure>
 
         <figure style="text-align: left; margin: 0;">
             <div class="zoomable-img-container">
-                <img src="https://origin.syscrafting.de/images/image_move_menu.webp"
+                <img src="/images/image_move_menu.webp"
                     alt="Bild: Overlay Menü im laufenden Spiel."
                     class="zoomable-img"
                     onclick="openModal(this)">
             </div>
-            <figcaption>Overlay Menü im laufenden Spiel.</figcaption>
+            <figcaption>
+                Overlay Menü im laufenden Spiel.
+            </figcaption>
         </figure>
 
     </div>
@@ -189,22 +263,26 @@
 
         <figure style="text-align: left; margin: 0;">
             <div class="zoomable-img-container">
-                <img src="https://origin.syscrafting.de/images/open_enter_image.webp"
+                <img src="/images/open_enter_image.webp"
                     alt="Bild: Eingabefeld Bilddateien öffnen."
                     class="zoomable-img"
                     onclick="openModal(this)">
             </div>
-            <figcaption>Eingabefeld Bilddateien öffnen.</figcaption>
+            <figcaption>
+                Eingabefeld Bilddateien öffnen.
+            </figcaption>
         </figure>
 
         <figure style="text-align: left; margin: 0;">
             <div class="zoomable-img-container">
-                <img src="https://origin.syscrafting.de/images/enter_image.webp"
+                <img src="/images/enter_image.webp"
                     alt="Bild: Eingabefeld Bilddateien."
                     class="zoomable-img"
                     onclick="openModal(this)">
             </div>
-            <figcaption>Eingabefeld Bilddateien.</figcaption>
+            <figcaption>
+                Eingabefeld Bilddateien.
+            </figcaption>
         </figure>
 
     </div>
@@ -219,22 +297,26 @@
         <div class="image-large-group">
             <figure>
                 <div class="zoomable-img-container">
-                    <img src="https://origin.syscrafting.de/images/edit_image_rotate_left.webp"
+                    <img src="/images/edit_image_rotate_left.webp"
                         alt="Bild: links drehen."
                         class="zoomable-img"
                         onclick="openModal(this)">
                 </div>
-                <figcaption>Bild nach links drehen.</figcaption>
+                <figcaption>
+                    Bild nach links drehen.
+                </figcaption>
             </figure>
 
             <figure>
                 <div class="zoomable-img-container">
-                    <img src="https://origin.syscrafting.de/images/edit_image_rotate_right.webp"
+                    <img src="/images/edit_image_rotate_right.webp"
                         alt="Bild: rechts drehen."
                         class="zoomable-img"
                         onclick="openModal(this)">
                 </div>
-                <figcaption>Bild nach rechts drehen.</figcaption>
+                <figcaption>
+                    Bild nach rechts drehen.
+                </figcaption>
             </figure>
         </div>
 
@@ -243,7 +325,7 @@
 
                 <figure style="text-align: left; margin: 0;">
                     <div class="zoomable-img-container">
-                        <img src="https://origin.syscrafting.de/images/rotate_range_plus.webp"
+                        <img src="/images/rotate_range_plus.webp"
                             alt="Bild: Rotationsbereich verringern."
                             class="zoomable-img"
                             onclick="openModal(this)">
@@ -252,7 +334,7 @@
 
                 <figure style="text-align: left; margin: 0;">
                     <div class="zoomable-img-container">
-                        <img src="https://origin.syscrafting.de/images/rotate_range_minus.webp"
+                        <img src="/images/rotate_range_minus.webp"
                             alt="Bild: Rotationsbereich erhöhen."
                             class="zoomable-img"
                             onclick="openModal(this)">
@@ -261,7 +343,7 @@
 
                 <figure style="text-align: left; margin: 0;">
                     <div class="zoomable-img-container">
-                        <img src="https://origin.syscrafting.de/images/enter_rotate_range_btn.webp"
+                        <img src="/images/enter_rotate_range_btn.webp"
                             alt="Bild: Eingabefeld Rotationsbereich öffnen."
                             class="zoomable-img"
                             onclick="openModal(this)">
@@ -270,18 +352,21 @@
 
                 <figure style="text-align: left; margin: 0;">
                     <div class="zoomable-img-container">
-                        <img src="https://origin.syscrafting.de/images/enter_rotate_range.webp"
+                        <img src="/images/enter_rotate_range.webp"
                             alt="Bild: Eingabefeld Rotationsbereich."
                             class="zoomable-img"
                             onclick="openModal(this)">
                     </div>
                 </figure>
             </div>
-            <figcaption>Der Drehbereich kann mit "+", "-" oder durch Eingabe mit "Rotate Range" festgelegt werden.</figcaption>
+            <figcaption>
+                Der Drehbereich kann mit "+", "-" oder durch Eingabe mit "Rotate Range" festgelegt werden.
+            </figcaption>
         </figure>
 
     </div>
 
+    <br>
     <h3 id="zoom_image">Bild zoomen</h3>
 
     <p>Die Zoom + und Zoom - Funktionen erhöhen bzw. reduzieren den Zoomfaktor, was zu einer Vergrößerung bzw. Verkleinerung des Bildes führt.</p>
@@ -291,22 +376,26 @@
         <div class="image-large-group">
             <figure>
                 <div class="zoomable-img-container">
-                    <img src="https://origin.syscrafting.de/images/edit_image_zoom_plus.webp"
+                    <img src="/images/edit_image_zoom_plus.webp"
                         alt="Bild: Zoom +"
                         class="zoomable-img"
                         onclick="openModal(this)">
                 </div>
-                <figcaption>Bild vergrößern.</figcaption>
+                <figcaption>
+                    Bild vergrößern.
+                </figcaption>
             </figure>
 
             <figure>
                 <div class="zoomable-img-container">
-                    <img src="https://origin.syscrafting.de/images/edit_image_zoom_minus.webp"
+                    <img src="/images/edit_image_zoom_minus.webp"
                         alt="Bild: Zoom -"
                         class="zoomable-img"
                         onclick="openModal(this)">
                 </div>
-                <figcaption>Bild verkleinern.</figcaption>
+                <figcaption>
+                    Bild verkleinern.
+                </figcaption>
             </figure>
         </div>
 
@@ -315,7 +404,7 @@
 
                 <figure style="text-align: left; margin: 0;">
                     <div class="zoomable-img-container">
-                        <img src="https://origin.syscrafting.de/images/zoom_range_plus.webp"
+                        <img src="/images/zoom_range_plus.webp"
                             alt="Bild: Zoomfaktor erhöhen."
                             class="zoomable-img"
                             onclick="openModal(this)">
@@ -324,7 +413,7 @@
 
                 <figure style="text-align: left; margin: 0;">
                     <div class="zoomable-img-container">
-                        <img src="https://origin.syscrafting.de/images/zoom_range_minus.webp"
+                        <img src="/images/zoom_range_minus.webp"
                             alt="Bild: Zoomfaktor verringern."
                             class="zoomable-img"
                             onclick="openModal(this)">
@@ -333,7 +422,7 @@
 
                 <figure style="text-align: left; margin: 0;">
                     <div class="zoomable-img-container">
-                        <img src="https://origin.syscrafting.de/images/enter_zoom_range_btn.webp"
+                        <img src="/images/enter_zoom_range_btn.webp"
                             alt="Bild: Eingabefeld Zoomfaktor öffnen."
                             class="zoomable-img"
                             onclick="openModal(this)">
@@ -342,18 +431,21 @@
 
                 <figure style="text-align: left; margin: 0;">
                     <div class="zoomable-img-container">
-                        <img src="https://origin.syscrafting.de/images/enter_zoom_range.webp"
+                        <img src="/images/enter_zoom_range.webp"
                             alt="Bild: Eingabefeld Zoomfaktor."
                             class="zoomable-img"
                             onclick="openModal(this)">
                     </div>
                 </figure>
             </div>
-            <figcaption>Der Zoomfaktor kann mit "+", "-" oder durch Eingabe "Zoom range" festgelegt werden.</figcaption>
+            <figcaption>
+                Der Zoomfaktor kann mit "+", "-" oder durch Eingabe "Zoom range" festgelegt werden.
+            </figcaption>
         </figure>
 
     </div>
 
+    <br>
     <h3 id="function_table">Funktionsübersicht</h3>
     <table id="function_table_content">
         <caption>Komplette Übersicht aller Funktionen und Anzeigen.</caption>
