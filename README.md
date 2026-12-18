@@ -1,10 +1,10 @@
 # **Meine erste Website**
-![Bild: syscrafting_home.png](syscrafting/images/syscrafting_home.png)
+![Bild: syscrafting_home.png](syscrafting/png_images/syscrafting_home.png)
 <br>
 <br>
 
 ## Der Raspberry PI3 als Server:
-![Bild: Raspberry.png](syscrafting/images/Raspberry.png)
+![Bild: Raspberry.png](syscrafting/png_images/Raspberry.png)
 <br>
 <br>
 
