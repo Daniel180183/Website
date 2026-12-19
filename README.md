@@ -20,6 +20,8 @@ Auf dieser Website teile ich spannende Projekte, die mich faszinieren, mit ander
 Das erste Projekt auf meiner Website ist die Anleitung für das [Ren'Py Image Positioning Tool](https://www.syscrafting.de/ipt.html).
 
 Ren'Py Image Positioning Tool: [GitHub-Repository](https://github.com/Daniel180183/RenPy-Image-Positioning-Tool).
+<br>
+<br>
 
 ## Messung des Stromverbrauchs des Raspberry-Servers mit dem INA219 Leistungssensormodul
 
