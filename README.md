@@ -23,6 +23,6 @@ Ren'Py Image Positioning Tool: [GitHub-Repository](https://github.com/Daniel1801
 <br>
 <br>
 
-## Messung des Stromverbrauchs des Raspberry-Servers mit dem INA219 Leistungssensormodul
+### Messung des Stromverbrauchs des Raspberry-Servers mit dem INA219 Leistungssensormodul
 
 ![Bild: raspberry_ina219.png](syscrafting/png_jpeg_images/raspberry_ina219.png)
