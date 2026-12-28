@@ -316,7 +316,7 @@ function hideFadeIn() {
         element.classList.remove("fade-out");
         element.classList.remove("hide");
         element.classList.add("fade-in");
-    }, 1);
+    }, 500);
 }
 
 function fadeOutCallIpt() {

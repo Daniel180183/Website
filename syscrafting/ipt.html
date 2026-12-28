@@ -70,7 +70,7 @@
 
     <br>
     <br>
-    <p>Lokal auf dem Tower.</p>
+    <p>Lokal auf dem Laptop.</p>
     <h1>Ren'Py Image Positioning Tool</h1>
 
     <p>Bei der Erstellung von Ren'Py-Projekten störte mich immer wieder, dass ich beim Positionieren von Bildern die Koordinaten abschätzen und das Script zur Kontrolle ständig neu laden musste. Um diesen Ablauf komfortabler zu gestalten, habe ich das Ren’Py Image Positioning Tool entwickelt. Damit können während eines laufenden Projektes Bilder geladen sowie deren Größe, Winkel und Position präzise angepasst werden. Die exakten Koordinaten und Eigenschaften der Bilder werden anschließend geordnet in einer Datei gespeichert, so dass sie sich bequem in das Projekt-Skript übertragen lassen.</p>
@@ -162,7 +162,7 @@
 
     <br>
     <p>
-        "Search for RenPy projects" durchsucht alle eingehängten Laufwerke nach Ren'Py-Projekten.
+        "Search for Ren'Py projects" durchsucht alle eingehängten Laufwerke nach Ren'Py-Projekten.
         <br>Der Fortschritt der Suche und die Anzahl der gefundenen Projekte werden angezeigt.
         <br>"Return" beendet die Installation und kehrt zum Hauptmenü zurück.
     </p>
@@ -171,7 +171,7 @@
 
         <figure style="text-align: left; margin: 0;">
             <img src="/images/installation_search_btn.webp"
-                alt="Bild: Projektsuche."
+                alt='Bild: Projektsuche - Button "Search for Ren'Py projects".'
                 class="zoomable-img"
                 onclick="openModal(this)">
             <figcaption>
@@ -181,7 +181,7 @@
 
         <figure style="text-align: left; margin: 0;">
             <img src="/images/installation_return.webp"
-                alt="Bild: Projektsuche."
+                alt='Bild: Projektsuche - Button "Return".'
                 class="zoomable-img"
                 onclick="openModal(this)">
             <figcaption>
@@ -191,7 +191,7 @@
 
         <figure style="text-align: left; margin: 0;">
             <img src="/images/installation_search_and_cancel.webp"
-                alt="Bild: Projektsuche."
+                alt="Bild: Fortschritt Projektsuche."
                 class="zoomable-img"
                 onclick="openModal(this)">
             <figcaption>
@@ -202,20 +202,71 @@
     </div>
 
     <br>
-
     <p>Nach der Projektsuche können mit "Show Ren'Py projects" alle gefundenen Projekte angezeigt und ausgewählt werden.
     <br>"Delete Ren'Py projects data" entfernt die gefundenen Projekte aus dem Suchspeicher.
-    </br>
+    </p>
 
-    <figure style="text-align: left; margin: 0;">
-        <img src="/images/installation_show_search_results_btn.webp"
-            alt="Bild: Ergebnisse der Projektsuche."
-            class="zoomable-img"
-            onclick="openModal(this)">
-        <figcaption>
-            Abgeschlossene Projektsuche.
-        </figcaption>
-    </figure>
+    <div class="image-column">
+
+        <figure style="text-align: left; margin: 0;">
+            <img src="/images/installation_show_search_results_btn.webp"
+                alt='Bild: Ergebnisse der Projektsuche / Button "Show Ren'Py projects".'
+                class="zoomable-img"
+                onclick="openModal(this)">
+            <figcaption>
+                Abgeschlossene Projektsuche / Gefundene Projekte anzeigen.
+            </figcaption>
+        </figure>
+
+        <figure style="text-align: left; margin: 0;">
+            <img src="/images/installation_delete_data_btn.webp"
+                alt='Bild: Ergebnisse der Projektsuche / Button "Delete Ren'Py projects data".'
+                class="zoomable-img"
+                onclick="openModal(this)">
+            <figcaption>
+                Abgeschlossene Projektsuche / Speicher für gefundene Projekte leeren.
+            </figcaption>
+        </figure>
+
+    </div>
+
+    <br>
+    <p>Durch die Auswahl des gewünschten Projektes werden alle erforderlichen Dateien in das Projektverzeichnis kopiert und die erforderlichen Codezeilen in die script.rpy geschrieben. Die script.rpy darf nicht schreibgeschützt sein.
+    </p>
+
+    <div class="image-column">
+
+        <figure style="text-align: left; margin: 0;">
+            <img src="/images/installation_project_selection.webp"
+                alt="Bild: Projektauswahl."
+                class="zoomable-img"
+                onclick="openModal(this)">
+            <figcaption>
+                Auswahl gewünschtes Projekt.
+            </figcaption>
+        </figure>
+
+        <figure style="text-align: left; margin: 0;">
+            <img src="/images/installation_complete.webp"
+                alt="Bild: Erfolgreich kopierte Dateien und schriebene Codezeilen."
+                class="zoomable-img"
+                onclick="openModal(this)">
+            <figcaption>
+                Auflistung aller kopierten Dateien und geschriebenen Codezeilen.
+            </figcaption>
+        </figure>
+
+        <figure style="text-align: left; margin: 0;">
+            <img src="/images/installation_script_project.webp"
+                alt="Bild: Neue Codezeilen."
+                class="zoomable-img"
+                onclick="openModal(this)">
+            <figcaption>
+                Neu geschriebene Codezeilen, um das Image Positioning Tool beim Projektstart automatisch zu laden und den verfügbaren Grafik- und Arbeitsspeicher zu ermitteln.
+            </figcaption>
+        </figure>
+
+    </div>
 
     <br>
     <h3 id="start_image_move">Image Move Menu starten</h3>
@@ -369,7 +420,7 @@
     <br>
     <h3 id="zoom_image">Bild zoomen</h3>
 
-    <p>Die Zoom + und Zoom - Funktionen erhöhen bzw. reduzieren den Zoomfaktor, was zu einer Vergrößerung bzw. Verkleinerung des Bildes führt.</p>
+    <p>Zoom + und Zoom - erhöht bzw. reduziert den Zoomfaktor, was zu einer Vergrößerung bzw. Verkleinerung des Bildes führt.</p>
 
     <div class="image-column">
 
@@ -440,6 +491,455 @@
             </div>
             <figcaption>
                 Der Zoomfaktor kann mit "+", "-" oder durch Eingabe "Zoom range" festgelegt werden.
+            </figcaption>
+        </figure>
+
+    </div>
+
+    <br>
+    <h3 id="xalign_image">Bild horizontal verschieben</h3>
+
+    <p>Xalign + und Xalign - verschiebt das Bild nach links oder rechts.</p>
+
+    <div class="image-column">
+
+        <div class="image-large-group">
+            <figure>
+                <div class="zoomable-img-container">
+                    <img src="/images/edit_image_xalign_plus.webp"
+                        alt="Bild: Verschiebung nach rechts."
+                        class="zoomable-img"
+                        onclick="openModal(this)">
+                </div>
+                <figcaption>
+                    Bild nach rechts verschieben.
+                </figcaption>
+            </figure>
+
+            <figure>
+                <div class="zoomable-img-container">
+                    <img src="/images/edit_image_xalign_minus.webp"
+                        alt="Bild: Verschiebung nach links."
+                        class="zoomable-img"
+                        onclick="openModal(this)">
+                </div>
+                <figcaption>
+                    Bild nach links verschieben.
+                </figcaption>
+            </figure>
+        </div>
+
+        <figure class="image-grid-figure">
+            <div class="image-2column-2row">
+
+                <figure style="text-align: left; margin: 0;">
+                    <div class="zoomable-img-container">
+                        <img src="/images/xalign_range_plus.webp"
+                            alt="Bild: Faktor horizontale Verschiebung erhöhen."
+                            class="zoomable-img"
+                            onclick="openModal(this)">
+                    </div>
+                </figure>
+
+                <figure style="text-align: left; margin: 0;">
+                    <div class="zoomable-img-container">
+                        <img src="/images/xalign_range_minus.webp"
+                            alt="Bild: Faktor horizontale Verschiebung verringern."
+                            class="zoomable-img"
+                            onclick="openModal(this)">
+                    </div>
+                </figure>
+
+                <figure style="text-align: left; margin: 0;">
+                    <div class="zoomable-img-container">
+                        <img src="/images/enter_xalign_range_btn.webp"
+                            alt="Bild: Eingabefeld horizontaler Verschiebungsfaktor öffnen."
+                            class="zoomable-img"
+                            onclick="openModal(this)">
+                    </div>
+                </figure>
+
+                <figure style="text-align: left; margin: 0;">
+                    <div class="zoomable-img-container">
+                        <img src="/images/enter_xalign_range.webp"
+                            alt="Bild: Eingabefeld horizontaler Verschiebungsfaktor."
+                            class="zoomable-img"
+                            onclick="openModal(this)">
+                    </div>
+                </figure>
+            </div>
+            <figcaption>
+                Der Faktor der horizontalen Verschiebung kann mit "+", "-" oder durch Eingabe "Xalign range" festgelegt werden.
+            </figcaption>
+        </figure>
+
+    </div>
+
+    <br>
+    <h3 id="yalign_image">Bild vertikal verschieben</h3>
+
+    <p>Yalign + und - verschiebt das Bild nach oben oder unten.</p>
+
+    <div class="image-column">
+
+        <div class="image-large-group">
+            <figure>
+                <div class="zoomable-img-container">
+                    <img src="/images/edit_image_yalign_plus.webp"
+                        alt="Bild: Verschiebung nach oben."
+                        class="zoomable-img"
+                        onclick="openModal(this)">
+                </div>
+                <figcaption>
+                    Bild nach oben verschieben.
+                </figcaption>
+            </figure>
+
+            <figure>
+                <div class="zoomable-img-container">
+                    <img src="/images/edit_image_yalign_minus.webp"
+                        alt="Bild: Verschiebung nach unten."
+                        class="zoomable-img"
+                        onclick="openModal(this)">
+                </div>
+                <figcaption>
+                </figcaption>
+            </figure>
+        </div>
+
+        <figure class="image-grid-figure">
+            <div class="image-2column-2row">
+
+                <figure style="text-align: left; margin: 0;">
+                    <div class="zoomable-img-container">
+                        <img src="/images/yalign_range_plus.webp"
+                            alt="Bild: Faktor vertikale Verschiebung erhöhen."
+                            class="zoomable-img"
+                            onclick="openModal(this)">
+                    </div>
+                </figure>
+
+                <figure style="text-align: left; margin: 0;">
+                    <div class="zoomable-img-container">
+                        <img src="/images/yalign_range_minus.webp"
+                            alt="Bild: Faktor vertikale Verschiebung verringern."
+                            class="zoomable-img"
+                            onclick="openModal(this)">
+                    </div>
+                </figure>
+
+                <figure style="text-align: left; margin: 0;">
+                    <div class="zoomable-img-container">
+                        <img src="/images/enter_yalign_range_btn.webp"
+                            alt="Bild: Eingabefeld vertikaler Verschiebungsfaktor öffnen."
+                            class="zoomable-img"
+                            onclick="openModal(this)">
+                    </div>
+                </figure>
+
+                <figure style="text-align: left; margin: 0;">
+                    <div class="zoomable-img-container">
+                        <img src="/images/enter_yalign_range.webp"
+                            alt="Bild: Eingabefeld vertikaler Verschiebungsfaktor."
+                            class="zoomable-img"
+                            onclick="openModal(this)">
+                    </div>
+                </figure>
+            </div>
+            <figcaption>
+                Der Faktor der vertikalen Verschiebung kann durch "+", "-" oder durch Eingabe "Yalign range" festgelegt werden.
+            </figcaption>
+        </figure>
+
+    </div>
+
+    <br>
+    <h3 id="flip_h">Bild horizontal spiegeln</h3>
+
+    <p>Flip h spiegelt das Bild horizontal.</p>
+
+    <div class="image-column">
+
+        <figure style="text-align: left; margin: 0;">
+            <div class="zoomable-img-container">
+                <img src="/images/edit_image_flip_h_inactive.webp"
+                    alt="Bild: horizontale Spiegelung."
+                    class="zoomable-img"
+                    onclick="openModal(this)">
+            </div>
+            <figcaption>
+                Bild horizontal spiegeln.
+            </figcaption>
+        </figure>
+
+        <figure style="text-align: left; margin: 0;">
+            <div class="zoomable-img-container">
+                <img src="/images/edit_image_flip_h_active.webp"
+                    alt="Bild: horizontale Spiegelung aufheben."
+                    class="zoomable-img"
+                    onclick="openModal(this)">
+            </div>
+            <figcaption>
+                Horizontale Spiegelung aufheben.
+            </figcaption>
+        </figure>
+
+    </div>
+
+    <br>
+    <h3 id="flip_v">Bild vertikal spiegeln</h3>
+
+    <p>Flip v spiegelt das Bild vertikal.</p>
+
+    <div class="image-column">
+
+        <figure style="text-align: left; margin: 0;">
+            <div class="zoomable-img-container">
+                <img src="/images/edit_image_flip_v_inactive.webp"
+                    alt="Bild: vertikale Spiegelung."
+                    class="zoomable-img"
+                    onclick="openModal(this)">
+            </div>
+            <figcaption>
+                Bild vertikal spiegeln.
+            </figcaption>
+        </figure>
+
+        <figure style="text-align: left; margin: 0;">
+            <div class="zoomable-img-container">
+                <img src="/images/edit_image_flip_v_active.webp"
+                    alt="Bild: vertikale Spiegelung aufheben."
+                    class="zoomable-img"
+                    onclick="openModal(this)">
+            </div>
+            <figcaption>
+                Vertikale Spiegelung aufheben.
+            </figcaption>
+        </figure>
+
+    </div>
+
+    <br>
+    <h3 id="image_size">Festlegung der Bildgröße.</h3>
+
+    <p>Durch die Eingabe von Höhe, Breite und Pixel pro Byte kann die maximale Anzahl der ladbaren Bilder genauer berechnet werden.</p>
+
+    <div class="image-column">
+
+        <figure style="text-align: left; margin: 0;">
+            <div class="zoomable-img-container">
+                <img src="/images/image_size.webp"
+                    alt="Bild: Eingabefeld Bildgröße öffnen."
+                    class="zoomable-img"
+                    onclick="openModal(this)">
+            </div>
+            <figcaption>
+                Eingabefeld für Höhe, Breite und Pixel pro Byte öffnen.
+            </figcaption>
+        </figure>
+
+        <figure style="text-align: left; margin: 0;">
+            <div class="zoomable-img-container">
+                <img src="/images/input_image_size.webp"
+                    alt="Bild: Eingabefeld Bildgröße."
+                    class="zoomable-img"
+                    onclick="openModal(this)">
+            </div>
+            <figcaption>
+                Eingabefeld für Höhe, Breite und Pixel pro Byte.
+            </figcaption>
+        </figure>
+
+    </div>
+
+    <br>
+    <h3 id="get_image_size">Bilddaten abrufen.</h3>
+
+    <p>Die Daten des aktuellen Bildes werden ausgelesen und genutzt, um die maximal ladbaren Bilder zu berechnen.</p>
+
+    <div class="image-column">
+
+        <figure style="text-align: left; margin: 0;">
+            <div class="zoomable-img-container">
+                <img src="/images/get_size.webp"
+                    alt="Bild: Anzeigefeld Bilddaten öffnen."
+                    class="zoomable-img"
+                    onclick="openModal(this)">
+            </div>
+            <figcaption>
+                Die Bilddaten des aktuellen Bildes werden angezeigt.
+            </figcaption>
+        </figure>
+
+        <figure style="text-align: left; margin: 0;">
+            <div class="zoomable-img-container">
+                <img src="/images/get_parameters.webp"
+                    alt="Bild: Bilddaten übernehmen."
+                    class="zoomable-img"
+                    onclick="openModal(this)">
+            </div>
+            <figcaption>
+                Die Bilddaten des aktuellen Bildes werden übernommen und für die Neuberechnung der maximal ladbaren Bilder genutzt.
+            </figcaption>
+        </figure>
+
+    </div>
+
+    <br>
+    <h3 id="move_individually">Layer einzeln bearbeiten</h3>
+
+    <p>Der in "Selected layer: "ausgewählte Layer kann verschoben, gedreht, gezoomt oder gespiegelt werden.</p>
+
+    <div class="image-column">
+
+        <figure style="text-align: left; margin: 0;">
+            <div class="zoomable-img-container">
+                <img src="/images/move_simultaneously.webp"
+                    alt="Bild: Einzelverschiebung aktivieren."
+                    class="zoomable-img"
+                    onclick="openModal(this)">
+            </div>
+            <figcaption>
+                Einzelverschiebung aktivieren.
+            </figcaption>
+        </figure>
+
+        <figure style="text-align: left; margin: 0;">
+            <div class="zoomable-img-container">
+                <img src="/images/layer_selection.webp"
+                    alt="Bild: Layer auswählen."
+                    class="zoomable-img"
+                    onclick="openModal(this)">
+            </div>
+            <figcaption>
+                Layerauswahl.
+            </figcaption>
+        </figure>
+
+    </div>
+
+    <br>
+    <h3 id="move_simultaneously">Layer simultan bearbeiten</h3>
+
+    <p>Alle aktiven Layer können gleichzeitig verschoben, gedreht, gezoomt oder gespiegelt werden.</p>
+
+    <figure style="text-align: left; margin: 0;">
+        <div class="zoomable-img-container">
+            <img src="/images/move_individually.webp"
+                alt="Bild: Simultanverschiebung aktivieren."
+                class="zoomable-img"
+                onclick="openModal(this)">
+        </div>
+        <figcaption>
+            Simultanverschiebung aktivieren.
+        </figcaption>
+    </figure>
+
+    <br>
+    <h3 id="delete_layers">Layer löschen</h3>
+
+    <p>Alle geladenen Layer werden gelöscht.</p>
+
+    <div class="image-column">
+
+        <figure style="text-align: left; margin: 0;">
+            <div class="zoomable-img-container">
+                <img src="/images/delete_button.webp"
+                    alt="Bild: Layer löschen."
+                    class="zoomable-img"
+                    onclick="openModal(this)">
+            </div>
+            <figcaption>
+                Alle geladenen Layer löschen.
+            </figcaption>
+        </figure>
+
+        <figure style="text-align: left; margin: 0;">
+            <div class="zoomable-img-container">
+                <img src="/images/delete_query.webp"
+                    alt="Bild: Layer löschen: Abfrage."
+                    class="zoomable-img"
+                    onclick="openModal(this)">
+            </div>
+            <figcaption>
+                Alle Layer löschen: Abfrage.
+            </figcaption>
+        </figure>
+
+    </div>
+
+    <br>
+    <h3 id="continue_game">Spiel Fortsetzen</h3>
+
+    <p>"Continue Game" setzt das Spiel fort.</p>
+    <p>"Continue Game and delete image(s)" löschte alle geladenen Layer und setzt das Spiel fort.</p>
+
+    <div class="image-column">
+
+        <figure style="text-align: left; margin: 0;">
+            <div class="zoomable-img-container">
+                <img src="/images/.webp"
+                    alt="Bild: Continue game."
+                    class="zoomable-img"
+                    onclick="openModal(this)">
+            </div>
+            <figcaption>
+                Spiel fortsetzen.
+            </figcaption>
+        </figure>
+
+        <figure style="text-align: left; margin: 0;">
+            <div class="zoomable-img-container">
+                <img src="/images/continue_delete.webp"
+                    alt="Bild: Continue game and delete Layers."
+                    class="zoomable-img"
+                    onclick="openModal(this)">
+            </div>
+            <figcaption>
+                Alle geladenen Layer löschen und das Spiel fortsetzen.
+            </figcaption>
+        </figure>
+
+        <figure style="text-align: left; margin: 0;">
+            <div class="zoomable-img-container">
+                <img src="/images/delete_query.webp"
+                    alt="Bild: Abfrage Layer löschen und Spiel fortsetzen."
+                    class="zoomable-img"
+                    onclick="openModal(this)">
+            </div>
+            <figcaption>
+                Alle geladenen Layer löschen und Spiel fortsetzen: Abfrage.
+            </figcaption>
+        </figure>
+
+    </div>
+
+    <br>
+    <h3 id=""></h3>
+
+    <p></p>
+
+    <div class="image-column">
+
+        <figure style="text-align: left; margin: 0;">
+            <div class="zoomable-img-container">
+                <img src="/images/.webp"
+                    alt="Bild:"
+                    class="zoomable-img"
+                    onclick="openModal(this)">
+            </div>
+            <figcaption>
+            </figcaption>
+        </figure>
+
+        <figure style="text-align: left; margin: 0;">
+            <div class="zoomable-img-container">
+                <img src="/images/.webp"
+                    alt="Bild:"
+                    class="zoomable-img"
+                    onclick="openModal(this)">
+            </div>
+            <figcaption>
             </figcaption>
         </figure>
 
