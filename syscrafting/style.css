@@ -51,6 +51,56 @@ a:hover::after {
     width: 100%;
 }
 
+/* Dropdown-Hauptbereich */
+.ipt-download-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Dropdown-Menü */
+.ipt-download-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    z-index: 100;
+
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+/*    min-width: 240px;*/
+/*    padding: 8px;*/
+
+    background-color: #232629;
+/*    border: 1px solid #555;
+    border-radius: 4px;*/
+
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+
+    transition:
+    opacity 0.2s ease 0.3s,
+    visibility 0s linear 0.5s;
+}
+
+/* Dropdown nach der Hauptlink-Animation öffnen */
+.ipt-download-dropdown:hover .ipt-download-menu {
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+
+    transition:
+    opacity 0.2s ease 0.3s,
+    visibility 0s;
+}
+
+/* Dropdown beim Verlassen schließen */
+.ipt-download-dropdown .ipt-download-menu a {
+    display: block;
+    white-space: nowrap;
+}
+
 h1 {
     color: #22af0e;
     font-size: 30px;
@@ -77,23 +127,6 @@ main {
     position: relative;
     z-index: 1;
 }
-
-/*figcaption {
-    width: 100%;
-    box-sizing: border-box;
-    white-space: normal;
-    overflow-wrap: break-word;
-}
-
-figure {
-    min-width: 0;
-}
-
-figure img {
-    display: block;
-    max-width: 100%;
-    height: auto;
-}*/
 
 .zoomable-img-container {
     position: relative;

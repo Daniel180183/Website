@@ -70,7 +70,7 @@
 
     <br>
     <br>
-    <p>Lokal auf dem Tower am 30.12.2026.</p>
+    <p>Lokal auf dem Laptop am 01.01.2027.</p>
     <h1>Ren'Py Image Positioning Tool</h1>
 
     <p>Bei der Erstellung von Ren'Py-Projekten störte mich immer wieder, dass ich beim Positionieren von Bildern die Koordinaten abschätzen und das Script zur Kontrolle ständig neu laden musste. Um diesen Ablauf komfortabler zu gestalten, habe ich das Ren’Py Image Positioning Tool entwickelt. Damit können während eines laufenden Projektes Bilder geladen sowie deren Größe, Winkel und Position präzise angepasst werden. Die exakten Koordinaten und Eigenschaften der Bilder werden anschließend geordnet in einer Datei gespeichert, so dass sie sich bequem in das Projekt-Skript übertragen lassen.</p>
@@ -99,8 +99,8 @@
         <li><a href="ipt.html#installation">Installation</a></li>
         <li><a href="ipt.html#start_image_move">Image Move Menü starten</a></li>
         <li><a href="ipt.html#load_image">Bild laden</a></li>
-        <li><a href="ipt.html#function_table">Funktionsübersicht</a></li>
         <li><a href="ipt.html#rotate_image">Bild drehen</a></li>
+        <li><a href="ipt.html#function_table">Funktionsübersicht</a></li>
     </ol>
 
     <hr>
@@ -135,11 +135,23 @@
             <span class="arrow-text">Das im gewünschten Projekt installierte Ren'Py Image Positioning Tool.</span>
             <span class="arrow"></span>
 
-            <span class="arrow-end" style="font-size: 85%;">
+            <div class="arrow-end ipt-download-dropdown" style="font-size: 85%;">
                 <a onclick="switchSiteStartDownloadIpt(event)">
                     &bull; Image Positioning Tool herunterladen.
                 </a>
-            </span>
+                <div class="ipt-download-menu">
+                    <a href="/downloads/RenPy_Image_Positioning_Tool_V0.2.9.13-linux.tar.bz2">
+                        &bull; V0.2.9.13 für Linux
+                    </a>
+                    <a href="/downloads/RenPy_Image_Positioning_Tool_V0.2.9.13-mac.zip">
+                        &bull; V0.2.9.13 für Mac
+                    </a>
+                    <a href="/downloads/RenPy_Image_Positioning_Tool_V0.2.9.13-win.zip">
+                        &bull; V0.2.9.13 für Windows
+                    </a>
+                </div>
+            </div>
+
         </li>
     </ul>
 
@@ -662,7 +674,7 @@
 
         <figure style="text-align: left; margin: 0;">
             <div class="zoomable-img-container">
-                <img src="/images/ipt/edit_image_flip_h_inactive.webp"
+                <img src="/images/ipt/edit_image_flip_h_active.webp"
                     alt="Bild: horizontale Spiegelung."
                     class="zoomable-img"
                     onclick="openModal(this)">
@@ -674,7 +686,7 @@
 
         <figure style="text-align: left; margin: 0;">
             <div class="zoomable-img-container">
-                <img src="/images/ipt/edit_image_flip_h_active.webp"
+                <img src="/images/ipt/edit_image_flip_h_inactive.webp"
                     alt="Bild: horizontale Spiegelung aufheben."
                     class="zoomable-img"
                     onclick="openModal(this)">
@@ -695,7 +707,7 @@
 
         <figure style="text-align: left; margin: 0;">
             <div class="zoomable-img-container">
-                <img src="/images/ipt/edit_image_flip_v_inactive.webp"
+                <img src="/images/ipt/edit_image_flip_v_active.webp"
                     alt="Bild: vertikale Spiegelung."
                     class="zoomable-img"
                     onclick="openModal(this)">
@@ -707,7 +719,7 @@
 
         <figure style="text-align: left; margin: 0;">
             <div class="zoomable-img-container">
-                <img src="/images/ipt/edit_image_flip_v_active.webp"
+                <img src="/images/ipt/edit_image_flip_v_inactive.webp"
                     alt="Bild: vertikale Spiegelung aufheben."
                     class="zoomable-img"
                     onclick="openModal(this)">

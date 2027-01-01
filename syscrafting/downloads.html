@@ -36,19 +36,20 @@
 
     <br>
     <br>
-    <p>Lokal auf dem Tower am 28.12.2026.</p>
+    <p>Lokal auf dem Laptop am 01.01.2027.</p>
     <h1 class="download-header">Downloads</h1>
     <br>
 
     <nav>
+
         <h3>
             <div class="download-item">
                 <a class="download-link"
-                    data-url="/downloads/RenPy_Image_Positioning_Tool_V0.1.1.8-linux.tar.bz2"
-                    data-filename="RenPy_Image_Positioning_Tool_V0.1.1.8-linux.tar.bz2"
+                    data-url="/downloads/RenPy_Image_Positioning_Tool_V0.2.9.13-linux.tar.bz2"
+                    data-filename="RenPy_Image_Positioning_Tool_V0.2.9.13-linux.tar.bz2"
                     onclick="animateDownloadLink(event)">
 
-                    Image Positioning Tool V0.1.1.8
+                    Image Positioning Tool V0.2.9.13 für Linux
 
                     <svg class="download-symbol" viewBox="0 0 24 24">
                         <path d="M12 2 V16 M6 10 L12 16 L18 10 M4 21 H20"
@@ -69,6 +70,92 @@
             </div>
         </h3>
 
+        <h3>
+            <div class="download-item">
+                <a class="download-link"
+                    data-url="/downloads/RenPy_Image_Positioning_Tool_V0.2.9.13-mac.zip"
+                    data-filename="RenPy_Image_Positioning_Tool_V0.2.9.13-mac.zip"
+                    onclick="animateDownloadLink(event)">
+
+                    Image Positioning Tool V0.2.9.13 für Mac
+
+                    <svg class="download-symbol" viewBox="0 0 24 24">
+                        <path d="M12 2 V16 M6 10 L12 16 L18 10 M4 21 H20"
+                            fill="none"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"/>
+                    </svg>
+
+                    <span class="download-progress">
+                        <span class="download-progress-fill"></span>
+                    </span>
+                </a>
+
+                <button class="download-cancel" type="button" hidden>
+                    Abbrechen
+                </button>
+            </div>
+        </h3>
+
+        <h3>
+            <div class="download-item">
+                <a class="download-link"
+                    data-url="/downloads/RenPy_Image_Positioning_Tool_V0.2.9.13-win.zip"
+                    data-filename="RenPy_Image_Positioning_Tool_V0.2.9.13-win.zip"
+                    onclick="animateDownloadLink(event)">
+
+                    Image Positioning Tool V0.2.9.13 für Windows
+
+                    <svg class="download-symbol" viewBox="0 0 24 24">
+                        <path d="M12 2 V16 M6 10 L12 16 L18 10 M4 21 H20"
+                            fill="none"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"/>
+                    </svg>
+
+                    <span class="download-progress">
+                        <span class="download-progress-fill"></span>
+                    </span>
+                </a>
+
+                <button class="download-cancel" type="button" hidden>
+                    Abbrechen
+                </button>
+            </div>
+        </h3>
+
+        <br>
+        <h3>
+            <div class="download-item">
+                <a class="download-link"
+                    data-url="/downloads/RenPy_Image_Positioning_Tool_V0.1.1.8-linux.tar.bz2"
+                    data-filename="RenPy_Image_Positioning_Tool_V0.1.1.8-linux.tar.bz2"
+                    onclick="animateDownloadLink(event)">
+
+                    Image Positioning Tool V0.1.1.8 für Linux
+
+                    <svg class="download-symbol" viewBox="0 0 24 24">
+                        <path d="M12 2 V16 M6 10 L12 16 L18 10 M4 21 H20"
+                            fill="none"
+                            stroke-width="2"
+                            stroke-linecap="round"
+                            stroke-linejoin="round"/>
+                    </svg>
+
+                    <span class="download-progress">
+                        <span class="download-progress-fill"></span>
+                    </span>
+                </a>
+
+                <button class="download-cancel" type="button" hidden>
+                    Abbrechen
+                </button>
+            </div>
+        </h3>
+
+        <br>
         <h3>
             <div class="download-item">
                 <a class="download-link"
@@ -114,19 +201,48 @@
             }
         }
 
-        const continueFunctionIpt = sessionStorage.getItem("continueSwitchSiteStartDownloadIpt");
+        const continueFunctionIptLinux = sessionStorage.getItem("continueSwitchSiteStartDownloadIptLinux");
 
-        if (continueFunctionIpt === "true") {
-            const continueFunctionIpt = sessionStorage.removeItem("continueSwitchSiteStartDownloadIpt");
+        if (continueFunctionIptLinux === "true") {
+            const continueFunctionIptLinux = sessionStorage.removeItem("continueSwitchSiteStartDownloadIptLinux");
 
-            const downloadLinkIpt = document.querySelector('a[data-filename="RenPy_Image_Positioning_Tool_V0.1.1.8-linux.tar.bz2"]');
+            const downloadLinkIptLinux = document.querySelector('a[data-filename=".tar.bz2"]');
 
-            if (downloadLinkIpt) {
+            if (downloadLinkIptLinux) {
                 animateDownloadLink({
-                    currentTarget: downloadLinkIpt
+                    currentTarget: downloadLinkIptLinux
                 });
             }
         }
+
+        const continueFunctionIptMac = sessionStorage.getItem("continueSwitchSiteStartDownloadIptMac");
+
+        if (continueFunctionIptMac === "true") {
+            const continueFunctionIptMac = sessionStorage.removeItem("continueSwitchSiteStartDownloadIptMac");
+
+            const downloadLinkIptMac = document.querySelector('a[data-filename=".tar.bz2"]');
+
+            if (downloadLinkIptMac) {
+                animateDownloadLink({
+                    currentTarget: downloadLinkIptMac
+                });
+            }
+        }
+
+        const continueFunctionIptWindows = sessionStorage.getItem("continueSwitchSiteStartDownloadIptWindows");
+
+        if (continueFunctionIptWindows === "true") {
+            const continueFunctionIptWindows = sessionStorage.removeItem("continueSwitchSiteStartDownloadIptWindows");
+
+            const downloadLinkIptWindows = document.querySelector('a[data-filename=".tar.bz2"]');
+
+            if (downloadLinkIptWindows) {
+                animateDownloadLink({
+                    currentTarget: downloadLinkIptWindows
+                });
+            }
+        }
+
     </script>
 
 </body>

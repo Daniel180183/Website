@@ -495,9 +495,23 @@ function switchSiteStartDownloadTq() {
     fadeOutCallDownloads();
 }
 
-function switchSiteStartDownloadIpt() {
-    sessionStorage.removeItem("continueSwitchSiteStartDownloadIpt");
-    sessionStorage.setItem("continueSwitchSiteStartDownloadIpt", "true");
+function switchSiteStartDownloadIptLinux() {
+    sessionStorage.removeItem("continueSwitchSiteStartDownloadIptLinux");
+    sessionStorage.setItem("continueSwitchSiteStartDownloadIptLinux", "true");
+
+    fadeOutCallDownloads();
+}
+
+function switchSiteStartDownloadIptMac() {
+    sessionStorage.removeItem("continueSwitchSiteStartDownloadIptMac");
+    sessionStorage.setItem("continueSwitchSiteStartDownloadIptMac", "true");
+
+    fadeOutCallDownloads();
+}
+
+function switchSiteStartDownloadIptWindows() {
+    sessionStorage.removeItem("continueSwitchSiteStartDownloadIptWindows");
+    sessionStorage.setItem("continueSwitchSiteStartDownloadIptWindows", "true");
 
     fadeOutCallDownloads();
 }
